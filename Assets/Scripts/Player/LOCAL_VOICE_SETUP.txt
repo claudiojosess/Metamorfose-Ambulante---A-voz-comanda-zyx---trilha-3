@@ -1,0 +1,37 @@
+METAMORFOSE AMBULANTE — COMANDOS E CALIBRAÇÃO DE VOZ
+
+No Windows, o jogo inicia o reconhecimento de frases automaticamente no menu e
+na corrida. Configure o reconhecimento de fala em português e autorize o acesso
+ao microfone para aplicativos de desktop.
+
+Comandos da corrida: "novo jogo", "pausar", "continuar", "reiniciar",
+"menu principal", "esquerda", "direita", "pular", "abaixar", "sólido",
+"líquido" e "gasoso". O reconhecedor do Windows também aceita alguns sinônimos,
+como "iniciar jogo", "retomar", "saltar" e "deslizar".
+
+Comandos do menu: "opções", "ajuda", "voltar", "sair", "tela cheia",
+"aumentar volume", "diminuir volume", "silenciar música" e "ativar música".
+Esses comandos também funcionam com o jogo pausado ou na tela de fim de jogo.
+
+CALIBRAÇÃO POR COMANDO
+
+Abra OPÇÕES > CALIBRAR CADA COMANDO DE VOZ. A lista pode ser rolada. Selecione
+GRAVAR ao lado de um comando e repita a frase pelo menos cinco vezes. Repita
+para cada comando que desejar. As amostras são salvas automaticamente e ao
+selecionar SALVAR E VOLTAR.
+
+Também é possível dizer "opções", "calibrar voz" e depois "gravar" seguido do
+nome do comando, por exemplo "gravar esquerda". Nesse fluxo, a gravação encerra
+automaticamente após cinco repetições ou 35 segundos, reativando os comandos do
+Windows. Diga "salvar e voltar" para retornar a Opções.
+
+O jogo usa o reconhecedor de frases do Windows até que todos os 21 comandos
+tenham pelo menos cinco amostras. Depois disso, usa a voz calibrada pelo jogador.
+O reconhecimento local compara o começo da fala com as gravações; a precisão
+depende do microfone, do ruído e da pronúncia. A build inclui amostras iniciais
+para as três formas. Elas podem ser substituídas gravando a voz do jogador.
+
+As amostras ficam em Application.persistentDataPath/
+aeromorph_voice_prefix_templates.json. O arquivo pessoal é carregado junto com
+as amostras incluídas em Assets/StreamingAssets. O teclado e os botões continuam
+disponíveis. A versão WebGL não oferece comandos completos por voz.
